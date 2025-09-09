@@ -10,8 +10,7 @@ Copie e cole no formato abaixo:
 ---
 
 **Nome:** yan pierre peixinho 
-**GitHub:** https://github.com/Girley2008?tab=repositories
-
+**GitHub:** https://github.dev/yanpierre444/html-exercicio-1
 ---
 
 **Nome:** Isabelle vitórya
